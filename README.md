@@ -1,2 +1,3 @@
-制作したゲームのプレイ動画を掲載しています。
-index.html を開くと、ゲーム概要とプレイ動画を閲覧できます。
+制作したゲームのプレイ動画です。
+GitHub Pages で公開していますので、以下のページからご覧ください。
+https://wachagon.github.io/AmidaTakoyaki/
